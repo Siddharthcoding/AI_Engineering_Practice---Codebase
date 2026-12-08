@@ -1,0 +1,19 @@
+# Python-generated files (matches at any subfolder depth)
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments (matches folder anywhere in tree)
+.venv/
+venv/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Documents & Notebook checkpoints (helpful for AI projects)
+*.docx
+.ipynb_checkpoints/
