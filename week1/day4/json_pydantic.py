@@ -58,6 +58,7 @@ raw_json = answer
 data_file = json.loads(raw_json)
 ticket = Ticket(**data_file)
 
+print(ticket)
 print(ticket.name)
 print(ticket.email)
 print(ticket.issue)
